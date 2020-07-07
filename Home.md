@@ -12,7 +12,7 @@ To deal with road intervals where the start_true and end_true are of interest at
 Very tricky bits of code tend to crop up.
 to deal with this problem we can define a custom float class that carries both 'true' and 'slk' information as if it was a single floating point number.
 
-the class below cab be used to initialize the interval class: instead of `Interval(start:float, end:float)` we can do `Interval(start:Slk_True,end:Slk_True)` end:Slk_True)
+the class below cab be used to initialize the interval class: instead of `Interval(start:float, end:float)` we can do `Interval(start:Slk_True,end:Slk_True)`
 
 
 ```python
